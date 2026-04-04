@@ -1,0 +1,2 @@
+week,model,k,accuracy,macro_f1,auc
+1,Logistic Regression,3,0.5422,0.4777,0.8069
